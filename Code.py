@@ -1,6 +1,6 @@
 import json
 import urllib.request
-from datetime import datetime
+from datetime import datetime // dev-B sua
 
 def fetch_and_save_weather():
     # API miễn phí lấy dữ liệu thời tiết hiện tại ở khu vực Tokyo/Saitama
